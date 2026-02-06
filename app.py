@@ -15,7 +15,7 @@ client = SupabaseConnection().client
 #Caminho do index
 @app.route("/")
 def index():
-    return render_template("index.html", titulo_do_meu_crud="CRUD LEGAL", app_name="TABELA LEGAL DO CRUD LEGAL", funcionarios=funcionario_dao.read_all())
+    return render_template("index.html", titulo_do_meu_crud="CRUD", app_name="TABELA USER", funcionarios=funcionario_dao.read_all())
 
 # Criando DAO para acessar a tabela funcionario
 funcionario_dao = FuncionarioDAO(client)
